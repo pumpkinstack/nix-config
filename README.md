@@ -1,4 +1,43 @@
-# nixos-config
+# NixOS configuration
+
+My flake-based NixOS setup, using Home Manager and Hyprland.
+
+## Layout
+
+| Path | Contents |
+| --- | --- |
+| `flake.nix` | Inputs and system definition |
+| `home/` | User config: browser (Zen), Hyprland, Nixcord, packages, XDG defaults |
+| `modules/system/` | System config: boot, desktop, gaming, services |
+| `overlays/` | Custom packages: `colorice`, `photocraft`, `heroic-beta` |
+| `shell/` | Development shells |
+
+## Usage
+
+Replace `<host>` with the configuration name in `flake.nix`.
+
+```sh
+sudo nixos-rebuild switch --flake .#<host>   # apply
+nix flake update                             # update inputs
+```
+
+This config is specific to my hardware. Review `modules/system/boot.nix` before reusing it, as it blacklists the `uvcvideo` (webcam) and `mt7921e` (MediaTek Wi-Fi) drivers.
+
+## Keybinds
+
+| Keys | Action |
+| --- | --- |
+| `Mod + B` | Browser |
+| `Mod + E` | File manager |
+| `Mod + Shift + V` | Code editor |
+| `Mod + H` | Heroic (beta) |
+| `Mod + Shift + W` | Set wallpaper |
+| `Print` | Screenshot monitor |
+| `Mod + Print` | Screenshot window |
+| `Mod + Shift + Print` | Screenshot region to clipboard |
+| `Mod + Alt + Print` | Screenshot region, frozen screen |
+
+The full list is in `home/hyprland/modules/binds.lua`.# nixos-config
 
 My personal NixOS configuration using flakes and Home Manager.
 
