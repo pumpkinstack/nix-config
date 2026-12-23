@@ -26,7 +26,7 @@
     };
 
     nixcord = {
-      url = "github:FlameFlag/nixcord";
+      url = "github:4evy/nixcord";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -67,7 +67,6 @@
             ];
             nixpkgs.config.allowUnfree = true;
           }
-          inputs.hyprland.nixosModules.default
           inputs.home-manager.nixosModules.default
           inputs.aagl.nixosModules.default
           {

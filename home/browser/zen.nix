@@ -176,51 +176,34 @@
       spacesForce = true;
       spaces = {
         Study = {
-          id = "ff210de6-a0e9-4b40-a759-b6597b1b305a";
           icon = "🕮";
           container = containers."Study".id;
           position = 1000;
         };
         Work = {
-          id = "04e4c20a-1083-4cd7-ad3e-14c4ab43288c";
           icon = "💼";
           container = containers."Work".id;
           position = 1001;
         };
         Personal = {
-          id = "24c36c6d-b4a9-4a3e-9796-34b4084e87f1";
           icon = "🏠";
           container = containers."Personal".id;
           position = 1002;
         };
         Sandbox = {
-          id = "c773c7b7-5b4c-4ec0-acd4-99a16197b03a";
           icon = "📦";
           container = containers."Sandbox".id;
           position = 1003;
         };
         Personal2 = {
-          id = "9190249f-ecb3-463e-8662-7fa8bff9e9c9";
           icon = "⛰️";
           container = containers."Personal2".id;
           position = 1004;
         };
         Sandbox2 = {
-          id = "57672bd1-9339-4583-baa6-f8140c1bbbc3";
           icon = "📦";
           container = containers."Sandbox2".id;
           position = 1005;
-        };
-      };
-
-      pinsForce = true;
-      pins = {
-        "GitHub" = {
-          id = "48e8a119-5a14-4826-9545-91c8e8dd3bf6";
-          workspace = spaces."Personal".id;
-          url = "https://github.com";
-          position = 101;
-          isEssential = false;
         };
       };
     };

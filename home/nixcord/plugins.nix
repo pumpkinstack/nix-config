@@ -9,7 +9,6 @@
     fakeNitro.enable = true;
     fixImagesQuality.enable = true;
     fixSpotifyEmbeds.enable = true;
-    fixYoutubeEmbeds.enable = true;
     hideMedia.enable = true;
     imageZoom.enable = true;
     mutualGroupDms.enable = true;
@@ -24,7 +23,6 @@
     userVoiceShow.enable = true;
     validReply.enable = true;
     validUser.enable = true;
-    youtubeAdblock.enable = true;
 
     # Vencord-only plugins
     alwaysExpandRoles.enable = true;
@@ -39,7 +37,6 @@
     disableCameras.enable = true;
     gitHubRepos.enable = true;
     themeLibrary.enable = true;
-    timezones.enable = true;
     userPfp.enable = true;
     whosWatching.enable = true;
     zipPreview.enable = true;

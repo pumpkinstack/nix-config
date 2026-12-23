@@ -10,16 +10,11 @@
       inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
   };
 
-  # programs.niri = {
-  #   enable = true;
-  #   package = inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri-unstable;
-  # };
-
   xdg.portal = {
     enable = true;
     extraPortals = with pkgs; [
       xdg-desktop-portal-gtk
-      xdg-desktop-portal-gnome # niri-flake recommends this for screencasting
+      xdg-desktop-portal-gnome 
     ];
     config = {
       hyprland = {
@@ -28,12 +23,6 @@
           "gtk"
         ];
       };
-      # niri = {
-      #   default = [
-      #     "gnome"
-      #     "gtk"
-      #   ];
-      # };
       common = {
         default = [ "gtk" ];
       };

@@ -20,6 +20,7 @@ in
     kernelPackages = pkgs.linuxPackages_zen;
     blacklistedKernelModules = [
       "uvcvideo"
+      "mt7921e"
     ];
     loader = {
       grub = {

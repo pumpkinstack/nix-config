@@ -7,11 +7,11 @@
 
 let
   pname = "photocraft";
-  version = "0.23.1";
+  version = "0.24.6";
 
   src = fetchurl {
     url = "https://github.com/storytold/photocraft/releases/download/v${version}/photocraft-${version}-linux-x86_64.AppImage";
-    hash = "sha256-BXR7PlJ+HgoMHeOZcDYc84yPyn6NPjYB7yCC+w5t0X8=";
+    hash = "sha256-mXFV5sDu7IS5ABH10uQJQU1zC55i3BeyA/+xjty4mfo=";
   };
 
   # unpacked copy, only used to grab the icon

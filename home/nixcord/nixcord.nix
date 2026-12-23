@@ -4,23 +4,26 @@
     inputs.nixcord.homeModules.nixcord
     ./plugins.nix
   ];
+
   programs.nixcord = {
     enable = true;
 
-    discord.vencord.enable = false;
-    discord.equicord.enable = true;
+    discord.electron = {
+      enable = true;
+      clientMod = "equicord";
 
-    discord.enable = true;
-    vesktop.enable = false;
-    discord.commandLineArgs = [
-      "--enable-features=VaapiVideoDecoder,MiddleClickAutoscroll"
-      "--ozone-platform-hint=auto"
-      "--enable-wayland-ime" # useful since you're on NixOS/Wayland likely
-    ];
+      commandLineArgs = [
+        "--enable-features=VaapiVideoDecoder,MiddleClickAutoscroll"
+        "--ozone-platform-hint=auto"
+        "--enable-wayland-ime"
+      ];
 
-    discord.settings = {
-      SKIP_HOST_UPDATE = true;
+      settings = {
+        SKIP_HOST_UPDATE = true;
+      };
     };
+
+    vesktop.enable = false;
 
     # Theming
     config = {

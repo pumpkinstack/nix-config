@@ -17,7 +17,7 @@ hl.bind(mod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mod .. " + SHIFT + V", hl.dsp.exec_cmd(codeEditor))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mod .. " + SHIFT + W", hl.dsp.exec_cmd("wallpaper-set"))
-hl.bind(mod .. " + H", hl.dsp.exec_cmd("heroic"))
+hl.bind(mod .. " + H", hl.dsp.exec_cmd("heroic-beta"))
 hl.bind(mod .. " + U", hl.dsp.exec_cmd("upscayl"))
 hl.bind(mod .. " + Y", hl.dsp.exec_cmd("pear-desktop"))
 hl.bind(mod .. " + CTRL + W", hl.dsp.exec_cmd("waypaper"))
@@ -64,7 +64,10 @@ hl.bind(mod .. " + mouse_up", hl.dsp.focus({ workspace = "m-1" }))
 -- Screenshot
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output"))
 hl.bind(mod .. " + Print", hl.dsp.exec_cmd("hyprshot -m window"))
-hl.bind(mod .. " + SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
+hl.bind(mod .. " + SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m region --freeze --clipboard-only"))
+
+-- Dropdown-friendly: freeze first, then select
+hl.bind(mod .. " + ALT + Print", hl.dsp.exec_cmd("hyprshot -m region --freeze"))
 
 -- Volume
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))

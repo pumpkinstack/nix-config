@@ -26,7 +26,7 @@
     pear-desktop
 
     # Gaming
-    heroic
+    heroic-beta
 
     # File Management & Viewers
     nautilus
@@ -58,5 +58,9 @@
     playerctl
     instaloader
     ffmpeg
+
+    # Work
+    postman
+    slack
   ];
 }
